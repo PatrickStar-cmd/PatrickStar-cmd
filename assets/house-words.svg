@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="60" viewBox="0 0 550 60" role="img" aria-labelledby="title desc">
+  <title id="title">A Song of Ice and Fire</title>
+  <desc id="desc">Winter Is Coming / Fire and Blood / Hear Me Roar! / Ours is the Fury / We Do Not Sow / As High as Honor / Family, Duty, Honor / Growing Strong / Unbowed, Unbent, Unbroken</desc>
+  <style>
+    svg { color:#15597e }
+    .words { font:italic bold 28px Georgia, "Times New Roman", serif; fill:currentColor; text-anchor:middle }
+    .line { opacity:0; animation:read 40.5s linear infinite }
+    .type { animation:write 40.5s steps(var(--letters),end) infinite }
+    .line, .type { animation-delay:var(--start) }
+    @keyframes read {
+      0%,9.1% { opacity:1 }
+      10.65%,100% { opacity:0 }
+    }
+    @keyframes write {
+      0% { clip-path:inset(0 calc(50% + var(--half)) 0 0) }
+      3.49% { clip-path:inset(0 calc(50% - var(--half)) 0 0) }
+      3.5%,100% { clip-path:inset(0) }
+    }
+    @media (prefers-color-scheme:dark) { svg { color:#9be5f0 } }
+    @media (prefers-reduced-motion:reduce) {
+      .line,.type { animation:none }
+      .first { opacity:1 }
+    }
+  </style>
+  <g fill="currentColor">
+    <path d="M0 30h28v1H0zM522 30h28v1h-28z" opacity=".55"/>
+    <path d="M42 21l3 7 6 2-6 2-3 7-3-7-6-2 6-2zM508 21l3 7 6 2-6 2-3 7-3-7-6-2 6-2z"/>
+  </g>
+  <g class="words">
+    <!-- Stark -->
+    <g class="line first" style="--start:-1.6s;--letters:16;--half:135px">
+      <g class="type"><text x="275" y="40">Winter Is Coming</text></g>
+    </g>
+    <!-- Targaryen -->
+    <g class="line" style="--start:2.9s;--letters:14;--half:114px">
+      <g class="type"><text x="275" y="40">Fire and Blood</text></g>
+    </g>
+    <!-- Lannister -->
+    <g class="line" style="--start:7.4s;--letters:13;--half:115px">
+      <g class="type"><text x="275" y="40">Hear Me Roar!</text></g>
+    </g>
+    <!-- Baratheon -->
+    <g class="line" style="--start:11.9s;--letters:16;--half:125px">
+      <g class="type"><text x="275" y="40">Ours is the Fury</text></g>
+    </g>
+    <!-- Greyjoy -->
+    <g class="line" style="--start:16.4s;--letters:13;--half:120px">
+      <g class="type"><text x="275" y="40">We Do Not Sow</text></g>
+    </g>
+    <!-- Arryn -->
+    <g class="line" style="--start:20.9s;--letters:16;--half:137px">
+      <g class="type"><text x="275" y="40">As High as Honor</text></g>
+    </g>
+    <!-- Tully -->
+    <g class="line" style="--start:25.4s;--letters:19;--half:162px">
+      <g class="type"><text x="275" y="40">Family, Duty, Honor</text></g>
+    </g>
+    <!-- Tyrell -->
+    <g class="line" style="--start:29.9s;--letters:14;--half:126px">
+      <g class="type"><text x="275" y="40">Growing Strong</text></g>
+    </g>
+    <!-- Martell -->
+    <g class="line" style="--start:34.4s;--letters:25;--half:224px">
+      <g class="type"><text x="275" y="40">Unbowed, Unbent, Unbroken</text></g>
+    </g>
+  </g>
+</svg>
