@@ -1,0 +1,286 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="592" height="80" viewBox="0 0 592 80" role="img" aria-labelledby="title desc">
+  <title id="title">A Song of Ice and Fire  House words and sigils</title>
+  <desc id="desc">Stark  Winter Is Coming / Targaryen  Fire and Blood / Lannister  Hear Me Roar! / Baratheon  Ours is the Fury / Greyjoy  We Do Not Sow / Arryn  As High as Honor / Tully  Family, Duty, Honor / Tyrell  Growing Strong / Martell  Unbowed, Unbent, Unbroken</desc>
+  <defs>
+    <linearGradient id="ocean" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9336bb"/>
+      <stop offset="35%" stop-color="#4356ce"/>
+      <stop offset="68%" stop-color="#006fa8"/>
+      <stop offset="100%" stop-color="#007c62"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="6%" y1="0%" x2="85%" y2="100%">
+      <stop stop-color="#ffefb6"/><stop offset=".25" stop-color="#d7a454"/>
+      <stop offset=".53" stop-color="#fff4c8"/><stop offset=".86" stop-color="#ae7337"/>
+      <stop offset="1" stop-color="#ffe4a1"/>
+    </linearGradient>
+    <linearGradient id="enamel" x1="0" y1="0" x2="1" y2=".9">
+      <stop stop-color="#ffffff" stop-opacity=".23"/>
+      <stop offset=".47" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".97" stop-color="#0a1532" stop-opacity=".23"/>
+    </linearGradient>
+    <path id="shield" d="M60 4Q84 14 115 13V57C115 90 95 116 60 132C25 116 5 90 5 57V13Q36 14 60 4Z"/>
+    <clipPath id="face"><use xlink:href="#shield"/></clipPath>
+    <g id="rim" fill="none" stroke-linejoin="round">
+      <use xlink:href="#shield" fill="url(#enamel)" stroke="#302132" stroke-width="8"/>
+      <use xlink:href="#shield" stroke="url(#edge)" stroke-width="5"/>
+      <use xlink:href="#shield" transform="translate(4 5) scale(.933)" stroke="#fff6ca" stroke-opacity=".5" stroke-width="1.5"/>
+    </g>
+    <g id="Stark">
+      <use xlink:href="#shield" fill="#eef4fc"/>
+      <g transform="translate(16 13) scale(.88 .96)">
+        <g fill="#485665" stroke="#334158" stroke-width="1.2" stroke-linejoin="round">
+          <path d="M30 47L48 54 34 63 17 61 9 68 5 67 14 56 28 54Z" fill="#728397"/>
+          <path d="M59 46L74 40 85 51 78 67 93 78 94 83 87 82 68 70 69 60 57 57Z" fill="#728397"/>
+          <path d="M2 37L14 31 20 24 19 14 26 21 36 14 33 23 47 25 43 29Q54 34 68 33Q79 30 86 39Q89 35 87 28L92 31Q89 20 78 18L82 16 67 10Q90 7 97 27Q102 43 88 49L90 57 84 55Q84 68 98 71L98 76 92 76 75 64 73 54Q62 49 53 54L46 58 41 56 27 72 9 81 5 79 9 74 21 68 30 55 22 60 23 54 16 56 22 45 12 46 9 43 20 39 8 41 4 40Z"/>
+        </g>
+        <path fill="#8997a7" d="M20 30L29 26 25 31 32 29 21 37 24 33 14 36ZM38 32L50 37 46 39 67 37 51 45 53 41 37 45 42 41 32 42ZM95 36L84 23 91 27Z"/>
+        <path fill="#26344b" d="M2 37L8 35 6 40 4 40ZM27 25L33 18 31 24Z"/>
+        <path fill="white" d="M16 32L22 31 20 34Z"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Targaryen">
+      <use xlink:href="#shield" fill="#151326"/>
+      <g transform="translate(12 16) scale(.96)">
+        <g fill="#ff3e45">
+        <path d="M45 53Q18 50 1 40L5 58Q13 51 18 67Q26 56 31 65L38 60L45 61Z"/>
+        <path fill="#ff8270" d="M4 44L31 54L13 51ZM23 54L36 57L31 61Z"/>
+        <g transform="translate(100 0) scale(-1 1)">
+        <path d="M45 53Q18 50 1 40L5 58Q13 51 18 67Q26 56 31 65L38 60L45 61Z"/>
+        <path fill="#ff8270" d="M4 44L31 54L13 51ZM23 54L36 57L31 61Z"/>
+        </g>
+        <path d="M51 48Q40 42 32 29L36 31L27 23L27 19L21 21L9 14L11 23L1 27L2 35L7 32L10 36L13 31L21 31L8 39L22 38L24 41L26 38Q33 49 49 57Z"/>
+        <path fill="#151326" d="M9 26L21 23L15 29Z"/>
+        <path fill="#ff8270" d="M21 24L25 22L24 25L30 29L21 28Z"/>
+        <g transform="translate(100 0) scale(-1 1)">
+        <path d="M51 48Q40 42 32 29L36 31L27 23L27 19L21 21L9 14L11 23L1 27L2 35L7 32L10 36L13 31L21 31L8 39L22 38L24 41L26 38Q33 49 49 57Z"/>
+        <path fill="#151326" d="M9 26L21 23L15 29Z"/>
+        <path fill="#ff8270" d="M21 24L25 22L24 25L30 29L21 28Z"/>
+        </g>
+        <path d="M46 51Q54 39 52 28L47 32L49 23L41 25L36 21L48 16L40 16L37 19L36 16L32 17L33 9L43 6L39 0L51 4L67 1L60 10L69 10L61 16L65 23L59 21Q68 39 55 55Z"/>
+        <path fill="#151326" d="M39 10L51 7L46 13Z"/>
+        <path fill="#ff8270" d="M53 9L61 5L54 14L58 19L51 15ZM55 23Q59 39 51 45L54 35Z"/>
+        <path d="M44 46Q44 52 34 61C12 89 57 111 73 87C84 69 63 61 53 72L48 68L50 84L65 79L59 76C69 70 75 87 55 90C36 91 33 76 46 70Q64 63 57 46Z"/>
+        <path fill="#ff8270" d="M55 50Q43 54 37 69L48 62L42 63ZM39 91Q61 104 73 82Q61 96 39 91Z"/>
+        </g>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Lannister">
+      <use xlink:href="#shield" fill="#ab1333"/>
+      <g transform="translate(19 17) scale(.82 .92)">
+        <g fill="#ffda61">
+          <path d="M59 55C75 63 89 53 83 41C81 35 66 30 66 18C66 8 75 4 83 5C93 6 98 16 95 24L99 23Q97 30 89 31L91 28Q81 26 79 19Q88 23 88 17C87 9 73 9 74 18C74 25 86 30 90 36C99 56 81 72 65 64Z"/>
+          <path d="M44 33Q27 36 18 20L19 27Q12 25 10 13L3 15Q2 9 9 8L5 4Q11 1 15 7L19 3Q22 7 18 13Q26 24 39 18Z"/>
+          <path d="M46 31Q28 44 15 37Q8 31 4 38L10 39Q1 40 4 47L10 44Q8 51 14 51L17 45Q24 46 24 51L32 45L30 51Q41 49 49 39Z"/>
+          <path d="M55 55Q44 58 38 54Q32 59 31 66L27 63L21 73Q10 72 12 81L17 78L16 84L23 83L26 87Q30 82 27 78L39 69L38 75Q51 71 58 63Z"/>
+          <path d="M35 25Q30 41 44 51L39 50Q43 60 57 63Q61 71 69 75L62 88L54 88Q45 88 44 97L50 94L50 98L57 95L62 98L69 96L69 91L79 77L80 83Q86 78 81 69Q74 67 71 58Q69 50 57 47L64 44Q58 41 55 30Z"/>
+          <path d="M25 11L31 9Q31 4 38 4Q44 0 50 4Q55 0 57 3Q58 5 56 8Q64 11 64 20L58 17Q58 25 65 28L58 29L64 37Q53 39 48 32L47 40L42 35L36 40Q31 31 38 21Q34 25 26 23L25 20L33 20L36 15Q34 14 32 17L26 17Q24 16 24 13Z" fill="#fff1ab"/>
+          <path d="M40 9L47 6L45 11L52 10L49 17L56 21L50 21L55 32L44 26L42 32L37 29L42 17L39 14Z"/>
+        </g>
+        <path fill="#a41432" d="M32 10L41 8L37 12Z M43 20L47 15L46 24Z M51 53C59 49 68 55 66 63Q62 54 51 53Z"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Baratheon">
+      <use xlink:href="#shield" fill="#ffcd40"/>
+      <g transform="translate(13 13) scale(.94 1.04)">
+        <g fill="#171421">
+          <path id="antler" d="M40 47Q29 36 16 35Q2 33 2 11Q6 24 13 27Q9 15 15 4Q14 24 23 30L30 33Q20 18 27 7Q25 23 36 29L34 20Q43 28 41 36L47 44Z"/>
+          <use xlink:href="#antler" transform="translate(100 0) scale(-1 1)"/>
+          <path d="M38 25L34 9 44 16 50 4 56 16 66 9 62 25Z M39 28H61V32H39Z"/>
+          <path d="M39 46L50 39 61 46 79 41Q77 53 64 55L65 60 59 72 61 89 56 86 50 99 44 86 39 90 41 72 35 60 36 55Q24 53 21 41Z"/>
+        </g>
+        <path fill="#ffcc46" d="M38 55L47 59 43 61 40 60ZM62 55L53 59 57 61 60 60ZM43 64L47 75Q50 78 53 75L57 64 56 77 50 82 44 77Z"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Greyjoy">
+      <use xlink:href="#shield" fill="#141623"/>
+      <g transform="translate(11 14) scale(.98 1.08)">
+        <g fill="#ffd25c">
+          <path d="M50 3Q29 18 33 31L36 42Q36 51 50 55Q64 51 64 42L67 31Q71 18 50 3Z"/>
+          <path d="M39 17L29 18 32 33 41 36ZM61 17L71 18 68 33 59 36Z"/>
+          <g id="tentacles" fill="none" stroke="#ffcf54" stroke-linecap="round">
+            <path d="M45 46Q34 37 23 42C10 47 4 31 15 27Q21 25 22 32" stroke-width="5"/>
+            <path d="M45 47C23 43 0 57 17 68Q24 72 26 63" stroke-width="6"/>
+            <path d="M46 49C23 57 20 79 31 80Q39 81 35 73" stroke-width="5.8"/>
+            <path d="M48 51C34 71 51 75 40 91" stroke-width="5"/>
+          </g>
+          <use xlink:href="#tentacles" transform="translate(100 0) scale(-1 1)"/>
+        </g>
+        <path fill="#1d1724" d="M37 34L47 39Q38 44 37 34ZM63 34L53 39Q62 44 63 34Z"/>
+        <path fill="#ffeda3" d="M49 12Q37 24 42 30Z"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Arryn">
+      <use xlink:href="#shield" fill="#2488c2"/>
+      <g transform="translate(14 16) scale(.92)">
+        <circle cx="50" cy="49" r="45" fill="#f7fcff"/>
+        <path fill="#298ac2" d="M44 54L56 48Q69 43 74 32L78 17 82 29 86 22 84 38 90 33Q89 49 77 55L84 56 58 66Z"/>
+        <path fill="#1b76af" d="M44 49L57 43 66 43 71 47 62 48 57 57 68 64 54 64 43 70 35 81 19 69 37 62Z"/>
+        <path fill="#2789bf" d="M53 56L41 41Q36 23 17 18L26 30 11 24 25 40 9 34Q14 48 34 52L21 54 40 61Z"/>
+        <path fill="#d7f5ff" d="M19 38Q36 44 43 54L38 52ZM62 45L65 45 63 46Z"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Tully">
+      <use xlink:href="#shield" fill="#184778"/>
+      <g clip-path="url(#face)" fill="#a73249">
+          <path transform="translate(-5)" d="M0 0H20C5 21 5 23 20 44S35 67 20 88S5 111 20 132V140H0V132C-15 111 -15 109 0 88S15 65 0 44S-15 21 0 0Z"/>
+          <path transform="translate(35)" d="M0 0H20C5 21 5 23 20 44S35 67 20 88S5 111 20 132V140H0V132C-15 111 -15 109 0 88S15 65 0 44S-15 21 0 0Z"/>
+          <path transform="translate(75)" d="M0 0H20C5 21 5 23 20 44S35 67 20 88S5 111 20 132V140H0V132C-15 111 -15 109 0 88S15 65 0 44S-15 21 0 0Z"/>
+          <path transform="translate(115)" d="M0 0H20C5 21 5 23 20 44S35 67 20 88S5 111 20 132V140H0V132C-15 111 -15 109 0 88S15 65 0 44S-15 21 0 0Z"/>
+      </g>
+      <g transform="translate(16 12) scale(.92 1.04)">
+        <path fill="#e8f4ff" stroke="#172d49" stroke-width="3" stroke-linejoin="round" d="M22 66L3 61 11 71 12 86 26 73Q69 80 91 36L91 20 83 27 74 19 66 21 78 26Q44 24 26 52L15 45 16 58Z"/>
+        <path fill="#a4c8e3" stroke="#172d49" stroke-width="2.4" d="M25 48L31 28 56 25Q40 31 25 48ZM58 69L45 84 41 72ZM37 57L53 46 50 61Z"/>
+        <path fill="#739dc2" d="M25 64Q41 38 67 34Q36 32 25 64Z"/>
+        <path fill="none" stroke="#234365" stroke-width="2.7" d="M66 26Q58 41 73 50M26 67Q57 68 75 43"/>
+        <circle cx="74" cy="33" r="3.8" fill="#11283c"/>
+        <path fill="#48739e" d="M50 38h4v4h-4Z M39 44h4v4h-4Z M56 46h4v4h-4Z"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Tyrell">
+      <use xlink:href="#shield" fill="#0f683f"/>
+      <g transform="translate(12 13) scale(.96)">
+        <g id="rose-petal" fill="#ffda55" stroke="#58421b" stroke-width="1.6" stroke-linejoin="round">
+          <path d="M50 46C21 41 17 16 34 12Q46 1 54 13Q66 6 74 18C85 36 57 46 50 46Z"/>
+          <path d="M28 20Q42 5 54 19Q64 12 72 23Q62 18 55 26Q44 13 28 20Z" fill="#fff099" stroke="none"/>
+        </g>
+        <use xlink:href="#rose-petal" transform="rotate(72 50 50)"/>
+        <use xlink:href="#rose-petal" transform="rotate(144 50 50)"/>
+        <use xlink:href="#rose-petal" transform="rotate(216 50 50)"/>
+        <use xlink:href="#rose-petal" transform="rotate(288 50 50)"/>
+        <g id="rose-inside">
+          <path d="M50 51Q30 42 37 30Q41 25 50 29C61 23 74 36 50 51Z" stroke="#805318" stroke-width="2.4" fill="#ffba32"/>
+        </g>
+        <use xlink:href="#rose-inside" transform="rotate(72 50 50)"/>
+        <use xlink:href="#rose-inside" transform="rotate(144 50 50)"/>
+        <use xlink:href="#rose-inside" transform="rotate(216 50 50)"/>
+        <use xlink:href="#rose-inside" transform="rotate(288 50 50)"/>
+        <circle cx="50" cy="50" r="12" stroke="#6c481a" stroke-width="2" fill="#ffef94"/><circle cx="50" cy="50" r="6" fill="#d28318"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+    <g id="Martell">
+      <use xlink:href="#shield" fill="#ff8e25"/>
+      <g transform="translate(16 16) scale(.91 .96)">
+        <g fill="#c72526">
+          <path id="flare" d="M40 24Q51 17 50 0Q61 8 57 28Z"/>
+          <use xlink:href="#flare" transform="rotate(30 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(60 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(90 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(120 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(150 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(180 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(210 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(240 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(270 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(300 50 50)"/>
+          <use xlink:href="#flare" transform="rotate(330 50 50)"/>
+          <circle cx="50" cy="50" r="30"/>
+        </g>
+        <circle cx="50" cy="50" r="24" fill="none" stroke="#ff7646" stroke-width="2"/>
+        <path d="M6 90L69 26 63 24 97 3 76 37 74 31 10 95Z" stroke="#8f2923" stroke-width="2" fill="#ffeb76"/>
+        <path d="M12 90L77 25" stroke="#fff8b4" stroke-width="2"/>
+      </g>
+      <use xlink:href="#rim"/>
+    </g>
+  </defs>
+  <style>
+    svg { color:#227695 }
+    .words { font:italic bold 28px Georgia, "Times New Roman", serif; fill:url(#ocean); text-anchor:middle }
+    .crest { fill:none }
+    .rule { stroke:currentColor; stroke-width:1; opacity:.4 }
+    .line { opacity:0; animation:read 40.5s linear infinite }
+    .type { animation:write 40.5s steps(var(--letters),end) infinite }
+    .line, .type { animation-delay:var(--start) }
+    @keyframes read {
+      0%,9.1% { opacity:1 }
+      10.65%,100% { opacity:0 }
+    }
+    @keyframes write {
+      0% { clip-path:inset(0 calc(50% + var(--half)) 0 0) }
+      3.49% { clip-path:inset(0 calc(50% - var(--half)) 0 0) }
+      3.5%,100% { clip-path:inset(0) }
+    }
+    @media (prefers-color-scheme:dark) {
+      svg { color:#9be5f0 }
+      #ocean stop:nth-child(1) { stop-color:#dfadff }
+      #ocean stop:nth-child(2) { stop-color:#95acff }
+      #ocean stop:nth-child(3) { stop-color:#61d9ff }
+      #ocean stop:nth-child(4) { stop-color:#68f6c0 }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .line,.type { animation:none }
+      .first { opacity:1 }
+    }
+  </style>
+  <g class="words">
+    <!-- Stark -->
+    <g class="line first" style="--start:-1.6s;--letters:16;--half:135px">
+      <use class="crest" xlink:href="#Stark" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Stark" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H148 M516 40H444"/>
+      <g class="type"><text x="296" y="50">Winter Is Coming</text></g>
+    </g>
+    <!-- Targaryen -->
+    <g class="line" style="--start:2.9s;--letters:14;--half:114px">
+      <use class="crest" xlink:href="#Targaryen" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Targaryen" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H169 M516 40H423"/>
+      <g class="type"><text x="296" y="50">Fire and Blood</text></g>
+    </g>
+    <!-- Lannister -->
+    <g class="line" style="--start:7.4s;--letters:13;--half:115px">
+      <use class="crest" xlink:href="#Lannister" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Lannister" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H168 M516 40H424"/>
+      <g class="type"><text x="296" y="50">Hear Me Roar!</text></g>
+    </g>
+    <!-- Baratheon -->
+    <g class="line" style="--start:11.9s;--letters:16;--half:125px">
+      <use class="crest" xlink:href="#Baratheon" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Baratheon" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H158 M516 40H434"/>
+      <g class="type"><text x="296" y="50">Ours is the Fury</text></g>
+    </g>
+    <!-- Greyjoy -->
+    <g class="line" style="--start:16.4s;--letters:13;--half:120px">
+      <use class="crest" xlink:href="#Greyjoy" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Greyjoy" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H163 M516 40H429"/>
+      <g class="type"><text x="296" y="50">We Do Not Sow</text></g>
+    </g>
+    <!-- Arryn -->
+    <g class="line" style="--start:20.9s;--letters:16;--half:137px">
+      <use class="crest" xlink:href="#Arryn" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Arryn" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H146 M516 40H446"/>
+      <g class="type"><text x="296" y="50">As High as Honor</text></g>
+    </g>
+    <!-- Tully -->
+    <g class="line" style="--start:25.4s;--letters:19;--half:162px">
+      <use class="crest" xlink:href="#Tully" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Tully" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H121 M516 40H471"/>
+      <g class="type"><text x="296" y="50">Family, Duty, Honor</text></g>
+    </g>
+    <!-- Tyrell -->
+    <g class="line" style="--start:29.9s;--letters:14;--half:126px">
+      <use class="crest" xlink:href="#Tyrell" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Tyrell" transform="translate(526 6) scale(.5)"/>
+      <path class="rule" d="M76 40H157 M516 40H435"/>
+      <g class="type"><text x="296" y="50">Growing Strong</text></g>
+    </g>
+    <!-- Martell -->
+    <g class="line" style="--start:34.4s;--letters:25;--half:224px">
+      <use class="crest" xlink:href="#Martell" transform="translate(6 6) scale(.5)"/>
+      <use class="crest" xlink:href="#Martell" transform="translate(526 6) scale(.5)"/>
+      <g class="type"><text x="296" y="50">Unbowed, Unbent, Unbroken</text></g>
+    </g>
+  </g>
+</svg>

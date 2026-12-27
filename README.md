@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/house-words-gradient.svg" width="550" alt="Winter Is Coming">
+  <img src="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/house-sigils.svg" width="592" alt="《冰与火之歌》九大家族的英文家训与族徽轮播  Stark  Winter Is Coming">
 </p>
 
 ## 🏆 精选作品

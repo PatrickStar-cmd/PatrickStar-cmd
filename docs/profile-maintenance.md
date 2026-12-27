@@ -6,9 +6,19 @@
 
 开场和五行个人介绍使用 Markdown 内的原生文字。[日间横幅](../assets/studio-day.webp)和[夜间横幅](../assets/studio-night.webp)共用同一构图，由 `picture` 选择主题。海底工作室参考了[澜澜的角色设定](https://github.com/PatrickStar-cmd/DeepCodex-pet)，海底插画与像素宝箱为主页新绘制的 AI 生成素材。
 
-[英文家训](../assets/house-words-gradient.svg)依次展示 Stark、Targaryen、Lannister、Baratheon、Greyjoy、Arryn、Tully、Tyrell 和 Martell。文字从紫色经蓝色渐变到青绿色。`ocean` 渐变定义浅色主题配色，深色主题在 `prefers-color-scheme:dark` 中覆盖四个色标。每句占 4.5 秒，一轮 40.5 秒。各组上方的注释标注家族，`--start` 控制起点，`--letters` 控制打字步数，`--half` 表示半行宽度。修改正文后同步更新 SVG 描述。开启减少动态效果时显示第一句。
+[英文家训与族徽](../assets/house-sigils.svg)每组使用一个 `.line` 同步切换文字和左右盾徽。两枚盾徽通过 `<use>` 引用同一个家族图案，打字遮罩仅作用于 `.type` 中的文字。文字从紫色经蓝色渐变到青绿色。`ocean` 渐变定义浅色主题配色，深色主题在 `prefers-color-scheme:dark` 中覆盖四个色标。每句占 4.5 秒，一轮 40.5 秒。各组上方的注释标注家族，`--start` 控制起点，`--letters` 控制打字步数，`--half` 表示半行宽度。修改正文后同步更新 SVG 描述。开启减少动态效果时显示史塔克的奔狼和第一句家训。
 
-家训拼写参考 [A Game of Thrones 附录](https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Appendix)以及 A Wiki of Ice and Fire 的[兰尼斯特家族词条](https://awoiaf.westeros.org/index.php/House_Lannister)。
+家训参考 [A Game of Thrones 附录](https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Appendix)。盾徽按家族纹章描述重绘，以下按轮播顺序列出。
+
+1. [Stark](https://awoiaf.westeros.org/index.php/House_Stark) 冰白底灰色奔狼
+2. [Targaryen](https://awoiaf.westeros.org/index.php/House_Targaryen) 黑底三首红龙
+3. [Lannister](https://awoiaf.westeros.org/index.php/House_Lannister) 绯红底金狮
+4. [Baratheon](https://awoiaf.westeros.org/index.php/House_Baratheon) 金底戴冠黑鹿
+5. [Greyjoy](https://awoiaf.westeros.org/index.php/House_Greyjoy) 黑底金色海怪
+6. [Arryn](https://awoiaf.westeros.org/index.php/House_Arryn) 天蓝底白月与蓝隼
+7. [Tully](https://awoiaf.westeros.org/index.php/House_Tully) 蓝红波纹底银鳟
+8. [Tyrell](https://awoiaf.westeros.org/index.php/House_Tyrell) 绿底金玫瑰
+9. [Martell](https://awoiaf.westeros.org/index.php/House_Martell) 橙底金枪贯穿红日
 
 ## 作品与徽章
 
@@ -37,7 +47,7 @@ GitHub 使用文件路径表示目录，不会保存空目录。
 在文件操作菜单中选择 Delete file，再提交删除。删除目录中最后一个文件后，目录也会消失。
 已经提交的文件可以从 Git 历史找回；未提交的编辑内容不在历史中。
 
-[编辑个人介绍](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/README.md) 或 [编辑家训轮播](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/assets/house-words-gradient.svg)。
+[编辑个人介绍](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/README.md) 或 [编辑家训与族徽](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/assets/house-sigils.svg)。
 
 ## 本地仓库
 
