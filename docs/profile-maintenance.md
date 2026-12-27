@@ -1,53 +1,31 @@
 # 个人主页维护说明
 
-本仓库的 `README.md` 会显示在 GitHub 个人主页。
+[公开主页](https://github.com/PatrickStar-cmd)使用本仓库的 [README.md](../README.md)。编辑前在 GitHub 文件历史中保留当前版本，提交后用公开主页核对深浅色和窄屏显示。
 
-## 修改自我介绍
+## 自我介绍与轮播
 
-打开 `assets/intro.svg`，修改文件底部的四段 `<text>` 文字并提交。
-文字按四句循环显示；渐变颜色由顶部 `intro-gradient` 的 `<stop>` 设置控制。
-修改后也应更新 SVG 的 `<desc>` 和 README 中图片的 `alt`，使备用介绍保持一致。
+开场和五行个人介绍使用 Markdown 内的原生文字。[日间横幅](../assets/studio-day.webp)和[夜间横幅](../assets/studio-night.webp)共用同一构图，由 `picture` 选择主题。海底工作室参考了[澜澜的角色设定](https://github.com/PatrickStar-cmd/DeepCodex-pet)，海底插画与像素宝箱为主页新绘制的 AI 生成素材。
 
-## 修改技术和游戏图标
+[英文家训](../assets/house-words.svg)依次展示 Stark、Targaryen、Lannister、Baratheon、Greyjoy、Arryn、Tully、Tyrell 和 Martell。每句占 4.5 秒，一轮 40.5 秒。各组上方的注释标注家族，`--start` 控制起点，`--letters` 控制打字步数，`--half` 表示半行宽度。修改正文后同步更新 SVG 描述。开启减少动态效果时显示第一句。
 
-编辑 `README.md` 中的 `<img>` 标签。标签排列顺序就是主页图标顺序。
-MATLAB 使用仓库内的 `assets/matlab-badge.svg`；其余徽标使用 Shields.io。
+家训拼写参考 [A Game of Thrones 附录](https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Appendix)以及 A Wiki of Ice and Fire 的[兰尼斯特家族词条](https://awoiaf.westeros.org/index.php/House_Lannister)。
 
-## 更新贡献贪吃蛇
+## 作品与徽章
 
-配置文件为 `.github/workflows/snake.yml`。
-当前每天 UTC 00:00（北京时间 08:00）自动生成浅色和深色 SVG，提交至 `output` 分支。
-定时任务可能延迟，新增贡献会在下次成功生成后体现在动画中。
+- `assets/projects/` 中的三张 1600 × 320 展示图取材于[谛听](https://github.com/PatrickStar-cmd/random-signal-agent/tree/main/docs/images)、[CSI Studio](https://github.com/PatrickStar-cmd/-WiFi-CSI-/tree/main/docs/images) 与[澜澜](https://github.com/PatrickStar-cmd/DeepCodex-pet/tree/main/previews)。调整作品顺序时，一起移动图片、简介、技术标签和链接。
+- `assets/skills/` 中的六张 SVG 分别用于编程语言、嵌入式与硬件、研究与开发方向、开发工具、Steam 和 Epic Games。品牌标志采用 [Simple Icons](https://github.com/simple-icons/simple-icons) 和仓库原有的 [MATLAB 图标](../assets/matlab-badge.svg)。更新徽章后同步修改 README 替代文字。
+- [横版存档](../assets/game-room.webp)用于桌面，[竖版存档](../assets/game-room-mobile.webp)用于宽度至多 540 像素的屏幕。Steam 徽章链接到个人主页，Epic Games 作为平台徽章展示。
 
-需要立即更新时，打开仓库 Actions → Snake → Run workflow，选择 `main` 并运行。
-运行成功后，检查 `output` 分支中的 `github-snake.svg` 和 `github-snake-dark.svg`。
-如果主页暂时显示旧图，可刷新页面并等待图片缓存更新。
+## 贡献贪吃蛇
 
-私有贡献是否包含在动画中，取决于 GitHub 个人主页的私有贡献展示设置。
-开启路径：个人主页贡献日历上方的 Contribution settings → Private contributions。
-这个设置只展示贡献日期和数量，不公开私有仓库内容。
+[Snake 工作流](../.github/workflows/snake.yml)每天 UTC 00:00（北京时间 08:00）排程，读取 GitHub 贡献并将两张透明 SVG 发布到 `output` 分支。浅色版用珊瑚粉蛇身与蓝紫色格子，深色版用薰衣草紫蛇身与蓝绿色格子。使用 `color_snake` 调整蛇身，`color_dots` 按贡献从少到多设置五种颜色。
 
-动画播放时，蛇会吃掉绿色格子；比较贡献图时，应观察动画刚开始的一轮。
+在 [Actions](https://github.com/PatrickStar-cmd/PatrickStar-cmd/actions/workflows/snake.yml) 中选择 Run workflow 和 `main` 可手动生成一次。核对更新时按以下顺序检查。
 
-### 贡献格子不一致时如何排查
-
-1. 先检查 GitHub 贡献日历是否已经包含目标日期的贡献；需要统计私有贡献时，确认已开启上述设置。
-2. 查看 Actions 中最近一次 Snake 的运行时间和结果。日历有新贡献，不代表已有 SVG 会立即改变；
-   等待每日生成，或在 `main` 上手动运行一次。
-3. 运行成功后，在 `output` 分支查看对应 SVG 的最近提交。
-   如果生成文件仍是旧版本，打开该次运行的 Generate contribution snake 和 Publish SVGs 日志查找原因。
-4. 如果 `output` 分支已有新文件而主页仍显示旧图，检查 README 引用的分支及浅色、深色文件名，
-   再等待 GitHub 图片代理或原始文件缓存更新。深色模式需要单独核对 `github-snake-dark.svg`。
-
-仓库里的生成文件和主页上的缓存图片是两个检查位置；重复刷新主页不能重新生成贡献动画。
-
-## 文件位置
-
-- `README.md`：主页布局和图片引用。
-- `assets/intro.svg`：渐变自我介绍动画。
-- `assets/matlab-badge.svg`：MATLAB 徽标。
-- `.github/workflows/snake.yml`：贪吃蛇生成与发布流程。
-- `output` 分支：工作流生成的贡献动画。
+1. 查看个人贡献日历。私有贡献的可见范围由 Contribution settings 中的 Private contributions 控制。
+2. 查看最新一次 Generate contribution snake 和 Publish SVGs 的日志，核对运行时间。
+3. 在 [output 分支](https://github.com/PatrickStar-cmd/PatrickStar-cmd/tree/output) 打开 `ocean-snake.svg` 和 `ocean-snake-dark.svg`。观察每轮开头的格子，蛇走过后格子会逐渐变空。
+4. 主页通过 jsDelivr 分发图像与动画，GitHub 图片代理和浏览器也会缓存。比较分支原图和主页版本，并为缓存更新预留时间。
 
 ## 在 GitHub 网页上管理文件
 
@@ -59,8 +37,7 @@ GitHub 使用文件路径表示目录，不会保存空目录。
 在文件操作菜单中选择 Delete file，再提交删除。删除目录中最后一个文件后，目录也会消失。
 已经提交的文件可以从 Git 历史找回；未提交的编辑内容不在历史中。
 
-主页介绍可以直接通过以下链接编辑：
-[编辑 intro.svg](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/assets/intro.svg)。
+[编辑个人介绍](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/README.md) 或 [编辑家训轮播](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/assets/house-words.svg)。
 
 ## 本地仓库
 
