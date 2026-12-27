@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/house-words.svg" width="550" alt="Winter Is Coming">
+  <img src="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/house-words-gradient.svg" width="550" alt="Winter Is Coming">
 </p>
 
 ## 🏆 精选作品
@@ -63,11 +63,11 @@
   <img src="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/skills/tools.svg" alt="Git  GitHub  VS Code  Docker  FastAPI">
 </p>
 
-## 🎮 游戏角落
+## 🗂️ 个人档案
 
 <picture>
-  <source media="(max-width: 540px)" srcset="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/game-room-mobile.webp">
-  <img src="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/game-room.webp" width="100%" alt="Patrick 的游戏存档  比奇堡码农  装备有键盘、鼠标、开发板  喜欢 FPS、策略和解谜  主线任务是制作自己的独立游戏  支线任务是让代码一次运行成功">
+  <source media="(max-width: 540px)" srcset="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/patrick-profile-mobile.webp">
+  <img src="https://cdn.jsdelivr.net/gh/PatrickStar-cmd/PatrickStar-cmd@main/assets/patrick-profile.webp" width="100%" alt="Patrick 的个人档案  比奇堡码农派大星  技术方向为嵌入式、无线通信和信号处理  常用键盘、鼠标和开发板  喜欢 FPS、策略和解谜游戏  想做自己的独立游戏，也希望代码一次运行成功">
 </picture>
 
 <p align="center">

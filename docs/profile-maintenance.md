@@ -6,7 +6,7 @@
 
 开场和五行个人介绍使用 Markdown 内的原生文字。[日间横幅](../assets/studio-day.webp)和[夜间横幅](../assets/studio-night.webp)共用同一构图，由 `picture` 选择主题。海底工作室参考了[澜澜的角色设定](https://github.com/PatrickStar-cmd/DeepCodex-pet)，海底插画与像素宝箱为主页新绘制的 AI 生成素材。
 
-[英文家训](../assets/house-words.svg)依次展示 Stark、Targaryen、Lannister、Baratheon、Greyjoy、Arryn、Tully、Tyrell 和 Martell。每句占 4.5 秒，一轮 40.5 秒。各组上方的注释标注家族，`--start` 控制起点，`--letters` 控制打字步数，`--half` 表示半行宽度。修改正文后同步更新 SVG 描述。开启减少动态效果时显示第一句。
+[英文家训](../assets/house-words-gradient.svg)依次展示 Stark、Targaryen、Lannister、Baratheon、Greyjoy、Arryn、Tully、Tyrell 和 Martell。文字从紫色经蓝色渐变到青绿色。`ocean` 渐变定义浅色主题配色，深色主题在 `prefers-color-scheme:dark` 中覆盖四个色标。每句占 4.5 秒，一轮 40.5 秒。各组上方的注释标注家族，`--start` 控制起点，`--letters` 控制打字步数，`--half` 表示半行宽度。修改正文后同步更新 SVG 描述。开启减少动态效果时显示第一句。
 
 家训拼写参考 [A Game of Thrones 附录](https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Appendix)以及 A Wiki of Ice and Fire 的[兰尼斯特家族词条](https://awoiaf.westeros.org/index.php/House_Lannister)。
 
@@ -14,7 +14,7 @@
 
 - `assets/projects/` 中的三张 1600 × 320 展示图取材于[谛听](https://github.com/PatrickStar-cmd/random-signal-agent/tree/main/docs/images)、[CSI Studio](https://github.com/PatrickStar-cmd/-WiFi-CSI-/tree/main/docs/images) 与[澜澜](https://github.com/PatrickStar-cmd/DeepCodex-pet/tree/main/previews)。调整作品顺序时，一起移动图片、简介、技术标签和链接。
 - `assets/skills/` 中的六张 SVG 分别用于编程语言、嵌入式与硬件、研究与开发方向、开发工具、Steam 和 Epic Games。品牌标志采用 [Simple Icons](https://github.com/simple-icons/simple-icons) 和仓库原有的 [MATLAB 图标](../assets/matlab-badge.svg)。更新徽章后同步修改 README 替代文字。
-- [横版存档](../assets/game-room.webp)用于桌面，[竖版存档](../assets/game-room-mobile.webp)用于宽度至多 540 像素的屏幕。Steam 徽章链接到个人主页，Epic Games 作为平台徽章展示。
+- [横版个人档案](../assets/patrick-profile.webp)用于桌面，[竖版个人档案](../assets/patrick-profile-mobile.webp)用于宽度至多 540 像素的屏幕。Steam 徽章链接到个人主页，Epic Games 作为平台徽章展示。
 
 ## 贡献贪吃蛇
 
@@ -37,7 +37,7 @@ GitHub 使用文件路径表示目录，不会保存空目录。
 在文件操作菜单中选择 Delete file，再提交删除。删除目录中最后一个文件后，目录也会消失。
 已经提交的文件可以从 Git 历史找回；未提交的编辑内容不在历史中。
 
-[编辑个人介绍](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/README.md) 或 [编辑家训轮播](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/assets/house-words.svg)。
+[编辑个人介绍](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/README.md) 或 [编辑家训轮播](https://github.com/PatrickStar-cmd/PatrickStar-cmd/edit/main/assets/house-words-gradient.svg)。
 
 ## 本地仓库
 
